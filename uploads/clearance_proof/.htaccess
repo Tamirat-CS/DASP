@@ -1,0 +1,8 @@
+# Prevent direct web access to uploaded clearance proof files (Proposal Section 7.6)
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

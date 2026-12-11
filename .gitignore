@@ -1,0 +1,16 @@
+# Uploaded sensitive files (never commit)
+uploads/clearance_proof/*
+!uploads/clearance_proof/.htaccess
+uploads/alumni_profiles/*
+!uploads/alumni_profiles/.htaccess
+
+# Local configuration overrides or environment files
+.env
+config/local.php
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
